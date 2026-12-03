@@ -23,6 +23,17 @@
     "explanation": "Nguồn: SU26_RE_1, source.pdf"
   },
   {
+    "question": "Though the emphasis may change, which two ele- ments are both essential and common to all three process models we talked about?",
+    "options": {
+      "A": "prediction, recommendation",
+      "B": "data mining, data cleaning",
+      "C": "resolve the business question, feedback loops",
+      "D": "testing, model deploymentC 1 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: SU26_RE_2, source.pdf"
+  },
+  {
     "question": "Is the following statement True/False? To succeed in this course you are expected to be proficient in any one of the following: R, Python or Java.",
     "options": {
       "A": "TRUE",
@@ -63,6 +74,17 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "2 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla When embarking on a data science project, why do you ultimately want to format your data so that it can be housed in something like a Pandas DataFrame or NumPy Array?",
+    "options": {
+      "A": "DataFrames/Arrays most closely resemble tables in relational databases.",
+      "B": "DataFrames/Arrays are the only structures in Python capable of holding significant amounts of data.",
+      "C": "Nearly all modeling algorithms take input data in a tabular format analogous to format of DataFrames/Arrays.",
+      "D": "All of the above"
+    },
+    "answer": "D",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Lets imagine there is a start-up that has a speech-to-text service that incorporates gestures and body language into its output. Which of the following products represents the most defensible business op- portunity.",
     "options": {
       "A": "Offer a service that hooks into streaming video and predicts the emotional state of people in the videos",
@@ -71,6 +93,17 @@
       "D": "Create a service that improves on existing audio recognition systems as a richer interface to mobile devices"
     },
     "answer": "D",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Lets imagine there is a start-up that has a speech-to-text service that incorporates gestures and body language into its output. They offer annotated meeting reports as a product and customers are gen-C 3 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla erally very satisfied, but sales to new customers tend to be very slow to acquire. Which of the following busi- ness opportunities should be the highest priority?",
+    "options": {
+      "A": "Develop and delivery new products to existing cus- tomers",
+      "B": "Develop new products and target new customers",
+      "C": "Use customer segmentation and/or market analy- sis to help marketing with new customers",
+      "D": "Use customer segmentation and/or market analy- sis to move into a different market"
+    },
+    "answer": "C",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -83,6 +116,15 @@
     },
     "answer": "C",
     "explanation": "Nguồn: SU26_RE_2, source.pdf"
+  },
+  {
+    "question": "Is the following statement true or false? CSV files are one of the most commonly used file for- mats for data science because file input/output is easy they are plain-text, and they work well with commonly used spreadsheet tools.",
+    "options": {
+      "A": "TRUE",
+      "B": "FALSEA 4 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: source.pdf"
   },
   {
     "question": "Which of the following DOES NOT represent a valid relational database to connector relationship?",
@@ -126,6 +168,17 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "5 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla Which of the following is most concerned with ensur- ing deployed models scale well with added users?",
+    "options": {
+      "A": "data scientist",
+      "B": "data analysts",
+      "C": "data engineer",
+      "D": "product manager"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which of the following is statements is the least cor- rect in the context of the EDA process",
     "options": {
       "A": "EDA is used to provide summary level insight into a dataset",
@@ -150,6 +203,15 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "True/False. The seaborn pairplot and other seaborn plotting functions exist as distinct tools from the plots B 6 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla available through matplotlib.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "In the continuing AAVAIL streaming case study ex- ample, one of the data features that can be useful in answering questions about customer churn is the total number of streams that a customer has watched. Imagine that you are working with a dataset where 10% of customers are missing this feature. A good place to start would be to go back and see if it's possi- ble to gather this information from the user logs, but assuming that this initiative is unsuccessful, you will have to decide what to do about this missing data. Which course of action is LEAST likely to be helpful in modeling churn?",
     "options": {
       "A": "Replace the missing stream count with the mean stream count among users where this information is available.",
@@ -157,6 +219,16 @@
       "C": "Use the other features in the dataset in a model to predict the missing stream counts"
     },
     "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "What is the main reason for using multiple imputa- tion?",
+    "options": {
+      "A": "Multiple imputation is necessary when more than one feature in the training data has missing values.",
+      "B": "Multiple imputation is a way to increase the size of your training dataset.",
+      "C": "Multiple imputation helps to better characterize the C 7 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla error introduced by replacing missing/unknown data with some chosen values."
+    },
+    "answer": "C",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -192,6 +264,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "Which statement is the least true about using Jupyter notebooks in the context of EDA",
+    "options": {
+      "A": "They naturally lend themselves to version control systems",
+      "B": "They can be ported from one environment to an- other easily",
+      "C": "They are helpful because a mixture of code and markdown enables storytelling",
+      "D": "They are integrated with the plotting library mat-A 8 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla plotlib",
+      "E": "They are integrated with the data manipulation li- brary pandas"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: FA25, source.pdf"
+  },
+  {
     "question": "Which of the following is NOT an example of as- sumption that you work with when making probability statements about a sample of data?",
     "options": {
       "A": "That there is an underlying population that your sample comes from",
@@ -216,6 +300,16 @@
     "explanation": "Nguồn: SU26_RE_2, source.pdf"
   },
   {
+    "question": "Company Z sent out a user satisfaction survey to its customers that included some demographic ques- tions. They want to determine if there is a difference C 9 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla in the age among users of Product 1 versus users of Product 2 (at least among the survey respondents). Which of the following is an appropriate null hypoth- esis for this study?",
+    "options": {
+      "A": "Users of Product 1 are on average older than users of Product 2.",
+      "B": "Users of Product 1 are on average younger than users of Product 2.",
+      "C": "Users of Product 1 and Product 2 are on average the same age."
+    },
+    "answer": "C",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which of the following is the least valid statement when it comes to dashboards?",
     "options": {
       "A": "Dashboards are an easy way to share summaries and findings",
@@ -223,6 +317,18 @@
       "C": "Dashboards are generally used after serveral itera- tions of the AI workflow",
       "D": "Dashboards are quick way to create portable simple plots",
       "E": "Dashboards can be used to tell the story of inves- tigative visualizations"
+    },
+    "answer": "D",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "data scientist at Company Z sorted the survey re- sponses by whether the respondents used Product 1 or Product 2 and then compiled their ages: Of the hypothesis test discussed in these contents what one is the most appropriate for testing the fol- lowing hypothesis? There is no age difference, on average, between the users of product 1 and the users of product 2 D 10 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+    "options": {
+      "A": "A 1-sample t-test",
+      "B": "A 2-sample t-test assuming equal variance",
+      "C": "Z-Test with continuity correction",
+      "D": "A 2-sample unequal variances t-test",
+      "E": "Binomial Test"
     },
     "answer": "D",
     "explanation": "Nguồn: source.pdf"
@@ -246,6 +352,18 @@
       "B": "False"
     },
     "answer": "A",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Which of the following is NOT and example of a valid strategy to deal with the multiple comparisons prob- lem?",
+    "options": {
+      "A": "Benjamini/Hochberg correction based on False dis- covery Rates",
+      "B": "Create a null distribution using permutations to help provide context C 11 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "Perform all comparisons then only keep the single test that performs the best",
+      "D": "If appropriate use an alternative modeling frame- work like generalized linear models",
+      "E": "Bonferroni Correction"
+    },
+    "answer": "C",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -286,6 +404,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "12 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla When printing the most representative words from each topic what best describes the insight we gain?",
+    "options": {
+      "A": "The top words in each topic correspond to the most frequently used words in the corpus",
+      "B": "The topics are defined by their representative words and the document is a mixture of these topics",
+      "C": "Documents have topics and the words describe the corpus",
+      "D": "The words make up the document and the topics describe the words",
+      "E": "Topics are latent features and the top words de- scribe the average document"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "The .fit_transform method corresponds to which scik- it-learn interface(s)? Choose one answer .",
     "options": {
       "A": "Transformer , Estimator , Predictor",
@@ -295,7 +425,7 @@
       "E": "Transformer , Predictor"
     },
     "answer": "B",
-    "explanation": "Nguồn: SU26_RE_2, source.pdf"
+    "explanation": "Nguồn: source.pdf"
   },
   {
     "question": "True/False. A principal reason for emphasizing the use of pipelines in the AI workflow is to have a consistent platform that enables comparison of many variants of the workflow.",
@@ -305,6 +435,18 @@
     },
     "answer": "A",
     "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Which of the following statements describes the best strategy to address class imbalance?",
+    "options": {
+      "A": "If there is a lot of data just use under-sampling otherwise use outlier detection algorithms. E 13 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "B": "Determine the best variant of SMOTE by compar- isons and use it.",
+      "C": "Continue to collect data until you have balanced classes.",
+      "D": "Use an outlier detection algorithm or SVM instead of a re-sampling technique.",
+      "E": "Compare re-sampling approaches to a baseline and to detection algorithms."
+    },
+    "answer": "E",
+    "explanation": "Nguồn: FA25, source.pdf"
   },
   {
     "question": "Which of the following statements is not a feature of the package imbalanced-learn imbalance?",
@@ -331,6 +473,15 @@
     "explanation": "Nguồn: SU26_RE_1, source.pdf"
   },
   {
+    "question": "True/False. tSNE is a reasonable alternative to PCA be- cause it describes a wider variety of structures. How-A 14 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla ever , it is still recommended to use another dimen- sionality reduction method, like PCA if the number of features is very high.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which statement best describes why visualization of topics can have an impact on the business opportuni- ty?",
     "options": {
       "A": "Because sharing with domain experts might enable topic-specific feature engineering",
@@ -341,6 +492,18 @@
     },
     "answer": "A",
     "explanation": "Nguồn: SU26_RE_1, source.pdf"
+  },
+  {
+    "question": "For credit applications, which of the following types of patterns would be the most undesirable for a super- vised learning algorithm to use?",
+    "options": {
+      "A": "Given salary > 50K and dept < 5K they will repay the loan",
+      "B": "Given salary > 80K they will repay the loan",
+      "C": "Given salary > 50K and Age > 25 and they will repay the loan",
+      "D": "Given salary > 50K and that they reside in a metro- politan (population >100K)",
+      "E": "Given salary > 50K and the degree nameC 15 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: source.pdf"
   },
   {
     "question": "Which of the following is not an example of an outlier detection algorithms?",
@@ -379,6 +542,15 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "True/False. The API for the reweighting algorithm has a number of custom methods that will require you to consult the documentation to ensure appropriate use.B 16 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which outlier detection method is known to work well on high-dimensional data?",
     "options": {
       "A": "Random Forests",
@@ -412,6 +584,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "Which of the following clustering methods does not need to set the number of clusters?",
+    "options": {
+      "A": "Gaussian mixture models",
+      "B": "Spectral clustering",
+      "C": "MiniBatch k-means",
+      "D": "k-means",
+      "E": "Dirichlet process Gaussian mixture modelsE 17 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "E",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "True/False. In the clustering case study, the suggested re-sampling methods drove a major improvement in model performance.",
     "options": {
       "A": "True",
@@ -442,6 +626,18 @@
     "explanation": "Nguồn: FA25, SU26_RE_1, source.pdf"
   },
   {
+    "question": "If you have data with a large number of features and you are sure that it will take some time to train and tune the model, which approach is LEAST likely to re- sult in a speed improvement during grid-searching?",
+    "options": {
+      "A": "In your pipeline use variance thresholding to limit the number of features B 18 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "B": "Use the Shuffle and split form of cross-validation",
+      "C": "Use a randomized grid search form of cross valida- tion",
+      "D": "Randomly subset the data",
+      "E": "Use PCA to reduce the dimensionality of the data before training"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: SU26_RE_2, source.pdf"
+  },
+  {
     "question": "Which of the following is not an example of a vari- ant/application of gradient decent that we have cov- ered?",
     "options": {
       "A": "batch gradient descent",
@@ -463,6 +659,18 @@
       "E": "The exchanged JSON is guaranteed to keep the same format"
     },
     "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Processing the corpus with the provided lemma- tize_document reduces the total number of tokens to what percentage of the original?",
+    "options": {
+      "A": "10-15%",
+      "B": "20-35%C 19 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "45-50%",
+      "D": "70-75%",
+      "E": "85-95%"
+    },
+    "answer": "C",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -499,6 +707,15 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "20 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla True/False. Models in the generalized linear mixture model (GLMM) family like multilevel models are gen- erally optimized using sophisticated techniques like MCMC sampling.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "When you use Watson Services like Watson Natural Language Understanding via the Python SDK, what are the three items that need to be saved? These items are generally saved on a local machine and included in scripts and notebooks as imported variables.",
     "options": {
       "A": "service version, service API key, service JSON map",
@@ -509,6 +726,18 @@
     },
     "answer": "C",
     "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Which of the following does not describe a feature of the Watson Natural Language Understanding ser- vice?",
+    "options": {
+      "A": "Perform document classification tasks using a cus- tom model built from text",
+      "B": "Identify high-level concepts that aren't necessarily directly referenced in the text",
+      "C": "Find people, places, events, and other types of en- tities mentioned in your content",
+      "D": "Recognize when two entities are related, and iden- tify the type of relation A 21 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "E": "Analyze the sentiment toward specific target phras- es and the sentiment of the document as a whole"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: FA25, source.pdf"
   },
   {
     "question": "Which of the following is not an example of a relevant question when tuning a NLP classification pipeline?",
@@ -547,6 +776,15 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "True/False. All images must be downloaded and saved locally before you can call classify from the connected IBM Watson Visual Recognition service.",
+    "options": {
+      "A": "True",
+      "B": "FalseB 22 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "simple CNN that runs on all ten classes and uses all of the data obtains approximately what level of accuracy?",
     "options": {
       "A": "62-77%",
@@ -575,6 +813,18 @@
     },
     "answer": "A",
     "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Which of the following was not discussed as a tunable parameter of a neural network?",
+    "options": {
+      "A": "Hardware availability",
+      "B": "Activation functions: sigmoid, tanh, softmax, ReLU, leaky ReLU",
+      "C": "Regularization techniques: weight decay, early stopping, dropout",
+      "D": "Training method: Loss function, learning rate, batch size, number of epochs A 23 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "E": "Structure: the number of hidden layers, the number of nodes in each layer"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: SU26_RE_1, source.pdf"
   },
   {
     "question": "True/False. Transfer learning is a recent advancement to come out of the field of reinforcement learning.",
@@ -619,6 +869,15 @@
     "explanation": "Nguồn: FA25, source.pdf"
   },
   {
+    "question": "True/False. A typical convolutional neural network is constructed using a combination of convolutional, pooling and dense layers. A 24 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "True/False. If we continue to add GPUs or other com- putational resources, the time it takes to train a model will always continue to decrease.",
     "options": {
       "A": "True",
@@ -647,6 +906,17 @@
     },
     "answer": "D",
     "explanation": "Nguồn: FA25, source.pdf"
+  },
+  {
+    "question": "Which of the following lists contains one or more ref- erences to a technology that is not a specific python package used to speed up and improve the perfor- mance of python code?",
+    "options": {
+      "A": "py-cuda, Cython",
+      "B": "multiprocessing, mpi4py C 25 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "subprocessing, symmetric-multiprocessing",
+      "D": "threading, ipyparallel"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: SU26_RE_1, source.pdf"
   },
   {
     "question": "Spark cluster is generally managed using a Docker container and a YAML file.",
@@ -679,6 +949,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "What is the principal reason to create a virtual envi- ronment before creating your model locally?",
+    "options": {
+      "A": "Because all models should have their own virtual environment",
+      "B": "Because it will ensure that the most recent pack- ages are used E 26 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "Because virtual environments can be containerized easily",
+      "D": "Because the Python client for Watson Machine Learning has specific dependencies",
+      "E": "Because it ensures that locally created/trained mod- els are compatible with Watson Machine Learning"
+    },
+    "answer": "E",
+    "explanation": "Nguồn: SU26_RE_1, source.pdf"
+  },
+  {
     "question": "True/False. You may only pass a pickle file to save your model in the your Watson Machine Learning library.",
     "options": {
       "A": "True",
@@ -709,6 +991,18 @@
     "explanation": "Nguồn: FA25, SU26_RE_2, source.pdf"
   },
   {
+    "question": "Docker containers run a private file system that is isolated from the host and other containers. What is the suggested way to access notebooks and scripts from within the container?",
+    "options": {
+      "A": "tmpfs mount",
+      "B": "use a named pipe E 27 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "bind mounts",
+      "D": "GitHub",
+      "E": "volumes"
+    },
+    "answer": "E",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which of the following is not a valid way to pass para- meter to a Spark MLlib model?",
     "options": {
       "A": "Pass a pickle file when the model is declared",
@@ -727,6 +1021,18 @@
       "B": "False"
     },
     "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "Which phrase most accurately reflects what is meant by the cold start problem in recommendation sys- tems?",
+    "options": {
+      "A": "A. When a new user is introduced and the recom- mendations are made on similarities",
+      "B": "B. When a new item is introduced and the recom- mendations are made on similarities",
+      "C": "C. When a new user is introduced and the recom- mendations are made on item popularity",
+      "D": "D. When a new user or new item is introduced and E 28 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla the recommendations depend on popularity",
+      "E": "E. When a new user or new item is introduced and the recommendations depend on similarities"
+    },
+    "answer": "E",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -771,6 +1077,15 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "29 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla True/False. When logging for the predict endpoint, runtime is considered an optional feature to be mon- itored.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "To pass a query to an API endpoint that has been set up to run inside of a Docker container , which of the following best describes the formats that have been used in the presented deployment workflows?",
     "options": {
       "A": "numpy ndarray, pandas DataFrame",
@@ -792,6 +1107,15 @@
       "E": "Returning to discuss the business opportunity after a model has been deployed"
     },
     "answer": "D",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "True/False. It is critical in machine learning model deployment workflows to ensure close to 100% test B 30 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla coverage before production.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
     "explanation": "Nguồn: source.pdf"
   },
   {
@@ -826,6 +1150,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "What is the purpose of Minikube in the context of Kubernetes?",
+    "options": {
+      "A": "It deploys a Kubernetes cluster to a remote service based on a specified YAML file",
+      "B": "It launches a Kubernetes cluster locally within a virtual machine or directly on the host B 31 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla",
+      "C": "It is used through a command line interface to interact with a Kubernetes cluster",
+      "D": "It allows you to work with multiple Docker contain- ers as if they were a single application",
+      "E": "It is the management layer for a Kubernetes cluster"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "Which of the following are three services provided by IBM Watson OpenScale?",
     "options": {
       "A": "Automatic CSS-HTML Generation, Hyerparameter Tuning, Performance Metrics",
@@ -844,6 +1180,17 @@
     },
     "answer": "B",
     "explanation": "Nguồn: FA25, source.pdf"
+  },
+  {
+    "question": "What is Port Forwarding in Docker?",
+    "options": {
+      "A": "The process of creating a data file on the local computer that persists after the container is closed",
+      "B": "Sending one container to multiple nodes on a mul- ticloud environment",
+      "C": "Allowing data to be passed in and out of a docker container and controlling which applications can do this",
+      "D": "Building one Docker image using another docker image as a templateC 32 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: SU26_RE_1, source.pdf"
   },
   {
     "question": "True/False. The date and time of a transaction should never be logged because this will only reflect past transactions and is not relevant to the performance of predictions on an on-going basis.",
@@ -875,6 +1222,18 @@
     "explanation": "Nguồn: source.pdf"
   },
   {
+    "question": "Your Flask application needs to error check the input when making a prediction. Which features need to be provided (at a minimum) as input given the context of this business opportunity?",
+    "options": {
+      "A": "The previous three months of data and the target month from the year before",
+      "B": "The target date and country",
+      "C": "At least one year of revenue data",
+      "D": "The recent number of transactions and the number of views",
+      "E": "Metadata associated with the streamsB 33 / 34\\nAID301c (FPTU_AI) Hoc trực tuyến tại https://quizlet.com/_g69nla"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: source.pdf"
+  },
+  {
     "question": "True/False. Unit testing and novelty detection provide an automated mechanism to monitor model perfor- mance.",
     "options": {
       "A": "True",
@@ -882,6 +1241,30 @@
     },
     "answer": "A",
     "explanation": "Nguồn: source.pdf"
+  },
+  {
+    "question": "To move through the AI enterprise workflow quickly, we used the concept of workflow templates. Which of the following aspects of the template contributes the least to the re-usability of these templates?",
+    "options": {
+      "A": "When they are used with a version control system",
+      "B": "Ensuring that the model exists as a separate Python module to be called by Flask",
+      "C": "Have an HTML endpoint for the Flask app to create dashboards",
+      "D": "Use a template for a unit test suite",
+      "E": "Ensure that data ingestion and data visualization code exists as a modules or scriptsC 34 / 34"
+    },
+    "answer": "C",
+    "explanation": "Nguồn: FA25, source.pdf"
+  },
+  {
+    "question": "When printing the most representative words from each topic what best describes the insight we gain",
+    "options": {
+      "A": "The top words in each topic correspond to the most frequently used words in the corpus",
+      "B": "The topics are defined by their representative words and the document is a mixture of these topics",
+      "C": "Documents have topics and the words describe the corpus",
+      "D": "The words make up the document and the topics describe the words",
+      "E": "Topics are latent features and the top words describe the average document"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: FA25"
   },
   {
     "question": "What is the role of Kube DNS in Kubernetes",
@@ -915,6 +1298,15 @@
     },
     "answer": "B",
     "explanation": "Nguồn: FA25, SU26_RE_1"
+  },
+  {
+    "question": "Models in the generalized linear mixture model (GLMM) family like multilevel models are generally optimized using sophisticated techniques like MCMC sampling.",
+    "options": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "explanation": "Nguồn: FA25"
   },
   {
     "question": "What happens if a pod fails in a Kubernetes deploymenP",
@@ -957,17 +1349,6 @@
     },
     "answer": "B",
     "explanation": "Nguồn: SP26"
-  },
-  {
-    "question": "What is Port Forwarding in Docker?",
-    "options": {
-      "A": "The process of creating a data file on the local computer that persists after the container is closed",
-      "B": "Sending one container to multiple nodes on a multicloud environment",
-      "C": "Allowing data to be passed in and out of a docker container and controlling which applications can do this",
-      "D": "Building one Docker image using another docker image as a template"
-    },
-    "answer": "C",
-    "explanation": "Nguồn: SU26_RE_1"
   },
   {
     "question": "Which of the following best describes the quality of datao",
@@ -1031,29 +1412,6 @@
       "D": "To gather raw data"
     },
     "answer": "B",
-    "explanation": "Nguồn: SU26_RE_1"
-  },
-  {
-    "question": "Which of the following lists contains one or more references to a technology that is not a specific python package used to speed up and improve the performance of python code?",
-    "options": {
-      "A": "py-cuda, Cython",
-      "B": "multiprocessing, mpi4py",
-      "C": "subprocessing, symmetric-multiprocessing",
-      "D": "threading, ipyparallel"
-    },
-    "answer": "C",
-    "explanation": "Nguồn: SU26_RE_1"
-  },
-  {
-    "question": "Which of the following was not discussed as a tunable parameter of a neural network?",
-    "options": {
-      "A": "Hardware availability",
-      "B": "Activation functions: sigmoid, tanh, softmax, ReLU, leaky ReLIJ",
-      "C": "Regularization techniques: weight decay, early stopping, dropout",
-      "D": "Training method: Loss function, learning rate, batch size, number of epochs",
-      "E": "Structure: the number of hidden layers, the number of nodes in each layer"
-    },
-    "answer": "A",
     "explanation": "Nguồn: SU26_RE_1"
   },
   {
@@ -1196,18 +1554,6 @@
     "explanation": "Nguồn: SU26_RE_1"
   },
   {
-    "question": "What is the principal reason to create a virtual environment before creating your model locally?",
-    "options": {
-      "A": "Because all models should have their own virtual environment",
-      "B": "Because it will ensure that the most recent packages are used",
-      "C": "Because virtual environments can be containerized easily",
-      "D": "Because the Python client for Watson Machine Learning has specific dependencies",
-      "E": "Because it ensures that locally created/trained models are compatible with Watson Machine Learning"
-    },
-    "answer": "E",
-    "explanation": "Nguồn: SU26_RE_1"
-  },
-  {
     "question": "Which of the following is a common use case for NLP in large enterprises?",
     "options": {
       "A": "Managing financial transactions",
@@ -1307,6 +1653,18 @@
     "explanation": "Nguồn: SU26_RE_2"
   },
   {
+    "question": "The fit_transform method corresponds to which scikit-learn interface(s)?",
+    "options": {
+      "A": "Transformer, Estimator, Predictor",
+      "B": "Transformer, Estimator",
+      "C": "Estimator, Predictor",
+      "D": "Transformer",
+      "E": "Transformer, Predictor"
+    },
+    "answer": "B",
+    "explanation": "Nguồn: SU26_RE_2"
+  },
+  {
     "question": "Which of the following is NOT a type of interface in scikit-learn",
     "options": {
       "A": "Transformer interface",
@@ -1372,18 +1730,6 @@
       "D": "Storing"
     },
     "answer": "A",
-    "explanation": "Nguồn: SU26_RE_2"
-  },
-  {
-    "question": "If you have data with a large number of features and you are sure that it will take some time to train and tune the model, which approach is LEAST likely to result in a speed improvement during grid-searching?",
-    "options": {
-      "A": "In your pipeline use variance thresholding to limit the number of features",
-      "B": "IJse the Shuffle and split form of cross-validation",
-      "C": "Use a randomized grid search form of cross validation",
-      "D": "Randomly subset the data",
-      "E": "Use PCA to reduce the dimensionality of the data before training"
-    },
-    "answer": "B",
     "explanation": "Nguồn: SU26_RE_2"
   },
   {
@@ -1583,17 +1929,6 @@
       "E": "False Negatives (FN)"
     },
     "answer": "D",
-    "explanation": "Nguồn: SU26_RE_2"
-  },
-  {
-    "question": "Though the emphasis may change, which FNO elements are both essential and common to all three process models we talked about?",
-    "options": {
-      "A": "prediction, recommendation",
-      "B": "data mining, data cleaning",
-      "C": "resolve the business question, feedback loops",
-      "D": "testing, model deployment"
-    },
-    "answer": "C",
     "explanation": "Nguồn: SU26_RE_2"
   },
   {
