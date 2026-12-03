@@ -301,7 +301,7 @@ window.quizSources['aid301c'] = {
         "E": "Simulation via Permutations"
       },
       "answer": "A",
-      "explanation": "Nguồn: SU26_RE_2, source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2, source.pdf"
     },
     {
       "question": "Company Z sent out a user satisfaction survey to its customers that included some demographic ques- tions. They want to determine if there is a difference in the age among users of Product 1 versus users of Product 2 (at least among the survey respondents). Which of the following is an appropriate null hypoth- esis for this study?",
@@ -323,7 +323,7 @@ window.quizSources['aid301c'] = {
         "E": "Dashboards can be used to tell the story of inves- tigative visualizations"
       },
       "answer": "D",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "data scientist at Company Z sorted the survey re- sponses by whether the respondents used Product 1 or Product 2 and then compiled their ages: Of the hypothesis test discussed in these contents what one is the most appropriate for testing the fol- lowing hypothesis? There is no age difference, on average, between the users of product 1 and the users of product 2",
@@ -639,7 +639,7 @@ window.quizSources['aid301c'] = {
         "E": "Use PCA to reduce the dimensionality of the data before training"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2, source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2, source.pdf"
     },
     {
       "question": "Which of the following is not an example of a vari- ant/application of gradient decent that we have cov- ered?",
@@ -729,7 +729,7 @@ window.quizSources['aid301c'] = {
         "E": "service API key, service URL, service IAMAuthentica- tor"
       },
       "answer": "C",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "Which of the following does not describe a feature of the Watson Natural Language Understanding ser- vice?",
@@ -777,7 +777,7 @@ window.quizSources['aid301c'] = {
         "E": "Autoencoders"
       },
       "answer": "B",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "True/False. All images must be downloaded and saved locally before you can call classify from the connected IBM Watson Visual Recognition service.",
@@ -816,7 +816,7 @@ window.quizSources['aid301c'] = {
         "B": "False"
       },
       "answer": "A",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "Which of the following was not discussed as a tunable parameter of a neural network?",
@@ -888,7 +888,7 @@ window.quizSources['aid301c'] = {
         "B": "False"
       },
       "answer": "B",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "True/False. It is reasonable to think of the commands in a Dockerfile as a step-by-step recipe on how to build up a Docker image.",
@@ -950,7 +950,7 @@ window.quizSources['aid301c'] = {
         "B": "False"
       },
       "answer": "A",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "What is the principal reason to create a virtual envi- ronment before creating your model locally?",
@@ -1004,7 +1004,7 @@ window.quizSources['aid301c'] = {
         "E": "volumes"
       },
       "answer": "E",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "Which of the following is not a valid way to pass para- meter to a Spark MLlib model?",
@@ -1025,7 +1025,7 @@ window.quizSources['aid301c'] = {
         "B": "False"
       },
       "answer": "B",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "Which phrase most accurately reflects what is meant by the cold start problem in recommendation sys- tems?",
@@ -1057,7 +1057,7 @@ window.quizSources['aid301c'] = {
         "D": "The l1 vs l2 comparison"
       },
       "answer": "B",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "True/False. The Spark collaborative filtering imple- mentation is built by default for explict feedback, but it can be used with implicit feedback just as easily.",
@@ -1111,7 +1111,7 @@ window.quizSources['aid301c'] = {
         "E": "Returning to discuss the business opportunity after a model has been deployed"
       },
       "answer": "D",
-      "explanation": "Nguồn: source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, source.pdf"
     },
     {
       "question": "True/False. It is critical in machine learning model deployment workflows to ensure close to 100% test coverage before production.",
@@ -1214,7 +1214,7 @@ window.quizSources['aid301c'] = {
         "D": "The CLI for communicating with the kubernetes cluster"
       },
       "answer": "D",
-      "explanation": "Nguồn: SU26_RE_2, source.pdf"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2, source.pdf"
     },
     {
       "question": "True/False. A Kubernetes pod can contain multiple kubernetes deployments",
@@ -1259,6 +1259,17 @@ window.quizSources['aid301c'] = {
       "explanation": "Nguồn: FA25, source.pdf"
     },
     {
+      "question": "Which of the following is NOT a benefit of using NLP in enterprises",
+      "options": {
+        "A": "Extracting insights from unstructured text data",
+        "B": "Automating customer service responses",
+        "C": "Creating complex hardware systems",
+        "D": "Enhancing data-driven decision-making"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: FA25"
+    },
+    {
       "question": "What is the role of Kube DNS in Kubernetes",
       "options": {
         "A": "To manage the API server",
@@ -1279,6 +1290,17 @@ window.quizSources['aid301c'] = {
       },
       "answer": "C",
       "explanation": "Nguồn: FA25, SU26_RE_1"
+    },
+    {
+      "question": "Which of the following is a key benefit of using Docker",
+      "options": {
+        "A": "It requires more resources than virtual machines",
+        "B": "It allows for easier deployment of applications",
+        "C": "It is only suitable for small applications",
+        "D": "It does not support multiple applications"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, FA25"
     },
     {
       "question": "Why is it important to ensure that minimally required data is available",
@@ -1406,7 +1428,7 @@ window.quizSources['aid301c'] = {
         "D": "ipyparallel"
       },
       "answer": "C",
-      "explanation": "Nguồn: SU26_RE_1"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_1"
     },
     {
       "question": "What is a common approach used by classifiers that default to a one-vs-all strategy?",
@@ -1660,7 +1682,7 @@ window.quizSources['aid301c'] = {
         "F": "Classification Analysis"
       },
       "answer": "F",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "Which of the following is a key aspect of applying data transformations",
@@ -1671,7 +1693,7 @@ window.quizSources['aid301c'] = {
         "D": "Data storage"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "Which of the following classifiers is inherently designed for multiclass classification?",
@@ -1704,7 +1726,7 @@ window.quizSources['aid301c'] = {
         "D": "The demographics of the customers"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "Which of the following is a common challenge when optimizing code for machine learning models?",
@@ -1715,7 +1737,7 @@ window.quizSources['aid301c'] = {
         "D": "Limited programming languages available"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "Which tool can be used to veriö,' the robustness of machine learning models?",
@@ -1792,7 +1814,7 @@ window.quizSources['aid301c'] = {
         "D": "docker-toolbox"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "What is the primary purpose of the pyplot module in Matplotlib?",
@@ -1858,7 +1880,7 @@ window.quizSources['aid301c'] = {
         "D": "upgrade ibm-watson"
       },
       "answer": "B",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "What is the purpose of the classification_report in sklearn?",
@@ -1892,7 +1914,7 @@ window.quizSources['aid301c'] = {
         "E": "False Negatives (FN)"
       },
       "answer": "D",
-      "explanation": "Nguồn: SU26_RE_2"
+      "explanation": "Nguồn: AID301c_Questions_Answers.md, SU26_RE_2"
     },
     {
       "question": "In the context of topic modeling, what does the bag-of-words representation refer to?",
@@ -1904,6 +1926,250 @@ window.quizSources['aid301c'] = {
       },
       "answer": "C",
       "explanation": "Nguồn: SU26_RE_2"
+    },
+    {
+      "question": "What is the first step in setting up the Watson Developer Cloud Python SDK?",
+      "options": {
+        "A": "Install the SDK",
+        "B": "Create an IBM Cloud account",
+        "C": "Create a resource for Natural Language Understanding",
+        "D": "Download the tutorial files"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "When you compiled the JSON files into a single DataFrame or NumPy array, about how many days did the entire range of dates span?",
+      "options": {
+        "A": "400",
+        "B": "450",
+        "C": "500",
+        "D": "600",
+        "E": "650"
+      },
+      "answer": "C",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What is the primary purpose of documenting your data before starting a project?",
+      "options": {
+        "A": "To impress stakeholders",
+        "B": "To streamline the modeling process and ensure data quality",
+        "C": "To increase project costs",
+        "D": "To avoid using Python"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What is a common issue with using accuracy as a metric for imbalanced classes?",
+      "options": {
+        "A": "It is always accurate.",
+        "B": "It can be misleading.",
+        "C": "It is the only metric available.",
+        "D": "It does not consider false positives."
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "The decision tree base models in random forests individually have high bias and low variance.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which country had the most total revenue when you summed across all purchases?",
+      "options": {
+        "A": "Singapore",
+        "B": "United Kingdom",
+        "C": "USA",
+        "D": "EIRE",
+        "E": "Germany"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "For given input lists: a,b,c and 1,2,3 Create a dictionary from two input lists.",
+      "options": {
+        "A": "```python\ndef make_dict(lst1,lst2):\n    res = {}\n    for key,value in zip(lst1,lst2):\n        res[key] = value\n    return res\n```",
+        "B": "```python\ndef make_dict(lst1,lst2):\n    res = {}\n    res[lst1] = lst2\n    return res\n```",
+        "C": "```python\ndef make_dict(lst1,lst2):\n    res = []\n    for key,value in (lst1,lst2):\n        res[key] = value\n    return res\n```",
+        "D": "```python\ndef make_dict(lst1,lst2):\n    res = []\n    for key,value in zip(lst1,lst2):\n        res[key] = value\n    return res\n```"
+      },
+      "answer": "A",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What is the first stage of the design thinking process?",
+      "options": {
+        "A": "Ideate",
+        "B": "Empathize",
+        "C": "Prototype",
+        "D": "Test"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which of the following is NOT a factor that affects the time spent on data cleaning?",
+      "options": {
+        "A": "Team experience",
+        "B": "Data quality",
+        "C": "Project requirements",
+        "D": "Company size"
+      },
+      "answer": "D",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Sparse matrices can be useful as a target destination for ETL, but what are the main caveats (choose one or more)?",
+      "options": {
+        "A": "You cannot convert directly from a numpy array to any of the scipy sparse matrices",
+        "B": "NumPy linear algebra functions generally cannot be called directly",
+        "C": "Saving to disk is not possible directly from a scipy sparse format",
+        "D": "The train test splits need to be performed by hand with scipy sparse matrices",
+        "E": "It is difficult to print to screen scipy sparse matrices directly"
+      },
+      "answer": "BE",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What is the primary purpose of dimensionality reduction in data science?",
+      "options": {
+        "A": "To increase the number of features",
+        "B": "To simplify models and reduce computation time",
+        "C": "To eliminate all data points",
+        "D": "To create more complex models"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What is a key reason for using existing NLP APIs instead of building models from scratch?",
+      "options": {
+        "A": "They are always more accurate",
+        "B": "They require less time and resources",
+        "C": "They are easier to understand",
+        "D": "They eliminate the need for data"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which Python package supports spawning processes for code optimization?",
+      "options": {
+        "A": "threading",
+        "B": "subprocess",
+        "C": "multiprocessing",
+        "D": "numpy"
+      },
+      "answer": "C",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which of the following best describes Continuous Deployment?",
+      "options": {
+        "A": "Manual deployments of software",
+        "B": "Automated deployments of software",
+        "C": "Merging changes infrequently",
+        "D": "Extensive testing before deployment"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What does a deployment in Kubernetes manage?",
+      "options": {
+        "A": "The API server",
+        "B": "The desired state of applications",
+        "C": "The health of worker nodes",
+        "D": "The network configuration"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What does ETL stand for in data processing?",
+      "options": {
+        "A": "Extract, Transform, Load",
+        "B": "Evaluate, Test, Load",
+        "C": "Extract, Transfer, Load",
+        "D": "Evaluate, Transform, Load"
+      },
+      "answer": "A",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which tool is mentioned as an industry standard in the Python ecosystem for data science?",
+      "options": {
+        "A": "RStudio",
+        "B": "Jupyter notebooks",
+        "C": "Spyder",
+        "D": "Tableau"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "In the design thinking process, what phase are team members currently working on?",
+      "options": {
+        "A": "Ideate",
+        "B": "Prototype",
+        "C": "Empathize",
+        "D": "Test"
+      },
+      "answer": "C",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which tool can help you scale your analysis with such massive data sources ?",
+      "options": {
+        "A": "Dask",
+        "B": "CSV application",
+        "C": "Visual Studio Code",
+        "D": "Database",
+        "E": "Pycharm"
+      },
+      "answer": "A",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "Which type of service exposes an application to external users?",
+      "options": {
+        "A": "Cluster IP",
+        "B": "Node Port",
+        "C": "Load Balancer",
+        "D": "Internal Service"
+      },
+      "answer": "C",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What percentage of a data scientist's time can be spent on data cleaning?",
+      "options": {
+        "A": "10%",
+        "B": "30%",
+        "C": "60%",
+        "D": "90%"
+      },
+      "answer": "C",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
+    },
+    {
+      "question": "What type of supervised learning is used when predicting a real-valued outcome?",
+      "options": {
+        "A": "Classification",
+        "B": "Regression",
+        "C": "Clustering",
+        "D": "Reinforcement Learning"
+      },
+      "answer": "B",
+      "explanation": "Nguồn: AID301c_Questions_Answers.md"
     }
   ]
 };
