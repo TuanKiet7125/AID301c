@@ -15,7 +15,7 @@ Không cần Node.js, framework hay bước build trên GitHub.
 ## Nội dung
 
 - `index.html`, `styles.css`, `app.js`: giao diện và luồng làm bài.
-- `aid301c.js`: 179 câu hỏi đã lọc trùng, kèm đáp án.
+- `aid301c.js`: 175 câu hỏi đã lọc trùng, kèm đáp án.
 - `aid301c.json`: bản dữ liệu JSON để tiện kiểm tra hoặc chỉnh sửa.
 - `sources.js`: khai báo nguồn câu hỏi cho giao diện.
 - `quiz-*.js`: logic chấm điểm và lưu tiến độ trên trình duyệt.
