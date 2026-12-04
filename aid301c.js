@@ -1369,8 +1369,10 @@ window.quizSources['aid301c'] = {
     {
       "question": "Which component is responsible for ensuring that applications are healthy and running in worker nodes",
       "options": {
-        "A": "D.",
-        "B": "Kubernetes Master Kubelet API Server Deployment"
+        "A": "Kubernetes Master",
+        "B": "Kubelet",
+        "C": "API Server",
+        "D": "Deployment"
       },
       "answer": "B",
       "explanation": "Nguồn: SU26_RE_1"
@@ -1540,10 +1542,11 @@ window.quizSources['aid301c'] = {
       "explanation": "Nguồn: SU26_RE_1"
     },
     {
-      "question": "Which file format is commonly used for storing structured data in a tabular format? A JSON",
+      "question": "Which file format is commonly used for storing structured data in a tabular format?",
       "options": {
+        "A": "JSON",
         "B": "XML",
-        "C": "csv",
+        "C": "CSV",
         "D": "TXT"
       },
       "answer": "C",
